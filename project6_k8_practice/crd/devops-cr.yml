@@ -1,0 +1,10 @@
+kind: Devopshema
+apiVersion: hema.com/v1
+metadata:
+  name: somu-learning-k8s
+spec:
+  name: somu learning k8s
+  skill: Devops
+  place: Texas
+  yearsOfExperience: 5 Years
+    

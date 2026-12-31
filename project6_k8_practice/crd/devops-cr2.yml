@@ -1,0 +1,10 @@
+kind: Devopshema
+apiVersion: hema.com/v1
+metadata:
+  name: somu-learning-ai
+spec:
+  name: somu learning AI
+  skill: AI-ML
+  place: Texas
+  yearsOfExperience: 3 Years
+    
